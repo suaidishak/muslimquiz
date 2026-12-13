@@ -20,7 +20,7 @@ const ADAM = { body: '#F2C230', hat: 'kopiah', hatCol: '#FFFFFF', kid: true, sle
 const GREEN = '#2E8A5A', BLUE = '#3C6FB6', GOLD = '#D9A21A';
 //@Q-BEGIN
 const Q = [
-  { li: 1, q: "Nabi manakah yang mendengar kata-kata seekor semut?", o: ["Nabi Daud", "Nabi Sulaiman", "Nabi Musa", "Nabi Isa"], a: 1, src: "Surah An-Naml 27:18-19", tag: "B · NABI SULAIMAN" },
+  { li: 1, q: "Nabi manakah yang Allah lembutkan besi baginya?", o: ["Nabi Sulaiman", "Nabi Daud", "Nabi Nuh", "Nabi Idris"], a: 1, src: "Surah Saba' 34:10-11", tag: "B · NABI DAUD" },
   { li: 3, q: "Api menjadi sejuk dan selamat untuk nabi manakah?", o: ["Nabi Nuh", "Nabi Hud", "Nabi Ibrahim", "Nabi Lut"], a: 2, src: "Surah Al-Anbiya 21:69", tag: "C · NABI IBRAHIM" },
   { li: 5, q: "Tongkat Nabi Musa AS bertukar menjadi apa?", o: ["Burung", "Singa", "Ikan", "Ular"], a: 3, src: "Surah Taha 20:20", tag: "D · ULAR" },
   { li: 7, q: "Unta betina menjadi mukjizat untuk nabi manakah?", o: ["Nabi Soleh", "Nabi Hud", "Nabi Syu'aib", "Nabi Yusuf"], a: 0, src: "Surah Al-A'raf 7:73", tag: "A · NABI SOLEH" },
@@ -176,21 +176,25 @@ function bird({ col = '#1A1A1E', wing = col, beak = '#E0A030', crest = null, s =
   g.scale.setScalar(s); g.traverse((o) => { if (o.isMesh) o.castShadow = true; }); return g;
 }
 const flap = (b, t, sp = 14, amp = 0.7, base = 0) => b.wings.forEach((w, i) => (w.rotation.x = (i ? 1 : -1) * (base + Math.sin(t * sp) * amp)));
-// 1) ants march into their nest in a valley
-function antValley(E) {
-  const S = desert(E, { ground: '#B89A6A', rock: '#8E6E4A', seed: 91 }); setSky(S, 'day');
-  const mound = new THREE.Mesh(new THREE.SphereGeometry(1.2, 20, 12, 0, Math.PI * 2, 0, Math.PI / 2), mat({ color: '#9A7448', roughness: 1 })); mound.scale.y = 0.6; mound.position.set(1.5, 0, -3); S.scene.add(mound);
-  const hole = new THREE.Mesh(new THREE.CircleGeometry(0.22, 16), new THREE.MeshBasicMaterial({ color: '#1A120A' })); hole.position.set(1.5, 0.66, -2.75); hole.rotation.x = -1.0; S.scene.add(hole);
-  const am = mat({ color: '#2A1A12', roughness: 0.5 });
-  S.ants = Array.from({ length: 14 }, (_, i) => { const g = new THREE.Group();
-    [0, 0.11, 0.22].forEach((x, k) => { const b = new THREE.Mesh(new THREE.SphereGeometry(k === 1 ? 0.045 : 0.065, 10, 8), am); b.position.x = x; b.scale.set(1.3, 0.9, 1); g.add(b); });
-    g.legs = [-1, 1].flatMap((z) => [0.06, 0.11, 0.16].map((x) => { const l = new THREE.Mesh(new THREE.CylinderGeometry(0.008, 0.008, 0.14, 4), am); l.position.set(x, -0.03, z * 0.07); l.rotation.x = z * 0.9; g.add(l); return l; }));
-    g.position.y = 0.05; g.scale.setScalar(0.75); S.scene.add(g); return g; });
-  S.lab = sprite('lbAnt', 'SEMUT · AN-NAML', '#2E5E4E', 2.4, 0.6); S.lab.position.set(0, 1.2, -3.2); S.scene.add(S.lab);
+// 1) an iron bar on an anvil glows, bends softly like a ribbon, and chain-mail rings appear (no person shown)
+function forgeSet(E) {
+  const S = skyScene(E, 'dusk', { ground: '#9A8468', rock: '#6E5A46', seed: 91 });
+  const dk = mat({ color: '#3A3C42', metalness: 0.6, roughness: 0.45 });
+  const base = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.6, 0.9, 10), mat({ color: '#6A4A2A' })); base.position.set(0, 0.45, -3); S.scene.add(base);
+  const body = new THREE.Mesh(new THREE.BoxGeometry(1.4, 0.4, 0.5), dk); body.position.set(0, 1.1, -3); S.scene.add(body);
+  const horn = new THREE.Mesh(new THREE.ConeGeometry(0.2, 0.7, 10), dk); horn.rotation.z = Math.PI / 2; horn.position.set(-1.05, 1.18, -3); S.scene.add(horn);
+  S.barCurve = new THREE.CatmullRomCurve3(Array.from({ length: 24 }, (_, i) => V3(i * 0.07 - 0.8, 0, 0)));
+  S.barMat = new THREE.MeshStandardMaterial({ color: '#5A5C62', emissive: '#FF6A1A', emissiveIntensity: 0, metalness: 0.5, roughness: 0.4 });
+  S.bar = new THREE.Mesh(new THREE.TubeGeometry(S.barCurve, 40, 0.07, 10), S.barMat); S.bar.position.set(0, 1.38, -3); S.scene.add(S.bar);
+  S.glow = new THREE.PointLight('#FF8A3A', 0, 6, 1.5); S.glow.position.set(0, 1.9, -2.4); S.scene.add(S.glow);
+  const rm = mat({ color: '#B8BCC4', metalness: 0.8, roughness: 0.3 });
+  S.rings = Array.from({ length: 9 }, (_, i) => { const r = new THREE.Mesh(new THREE.TorusGeometry(0.13, 0.025, 8, 20), rm); const c = i % 3, w = Math.floor(i / 3);
+    r.position.set(-0.2 + c * 0.2, 0.62 + w * 0.17, -2.68); r.rotation.y = (c + w) % 2 ? 0.9 : -0.9; S.scene.add(r); r.visible = false; return r; });
+  S.lab = sprite('lbBesi', 'BESI MENJADI LEMBUT', '#2E5E4E');
   return S;
 }
-function antTick(S, t) { S.ants.forEach((g, i) => { const u = ((t * 0.12 + i / S.ants.length) % 1), x = -4 + u * 5.5, z = -1.2 - u * 1.6 + Math.sin(u * 9) * 0.25;
-  g.position.x = x; g.position.z = z; g.rotation.y = Math.atan2(-(-1.6 + Math.cos(u * 9) * 2.25), 5.5) * 0 + 0.28; g.visible = u < 0.97; g.legs.forEach((l, k) => (l.rotation.z = Math.sin(t * 30 + k * 2) * 0.5)); }); }
+function bendBar(S, k) { S.barCurve.points.forEach((v, i) => { const u = i / 23, e = 2 * u - 1; v.set(u * 1.8 - 0.9, -0.55 * k * Math.max(0, Math.abs(e) - 0.35) ** 1.3, Math.sin(u * Math.PI * 3) * 0.28 * k); });
+  S.bar.geometry.dispose(); S.bar.geometry = new THREE.TubeGeometry(S.barCurve, 60, 0.07, 10); }
 // 2) a bonfire that turns cool: flames to blue-green light, flowers sprout around
 function fireSet(E) {
   const S = skyScene(E, 'night', { ground: '#6A5A48', rock: '#4A3E32', seed: 93 });
@@ -263,7 +267,7 @@ export function buildShots(E) {
   };
   X = { lima: Wd('lima', 0) };
 //@SETSLINE-BEGIN
-  const CL = classroom(E), AV = antValley(E), FR = fireSet(E), SF = staffSet(E), CM = camelSet(E), WL = wellSet(E);
+  const CL = classroom(E), FG = forgeSet(E), FR = fireSet(E), SF = staffSet(E), CM = camelSet(E), WL = wellSet(E);
   const RESET_EXTRA = () => {};
 //@SETSLINE-END
   const hm = new Toon(LOOK.hamid), ad = new Toon(ADAM, { height: 1.25 });
@@ -300,9 +304,11 @@ export function buildShots(E) {
   // answer shots
   const ans = (k, o) => add({ id: `A${k + 1}`, at: cut(Q[k].li + 1), ...o });
 //@ANS-BEGIN
-  ans(0, { note: 'ants march into their nest in a valley; SEMUT · AN-NAML', draw(lt, d, t) {
-    antTick(AV, t); popLab(AV.lab, clamp((lt - 0.5) / 0.4));
-    shoot(AV.scene, [], V3(-2.0, 1.3, 1.2), V3(-0.8, 1.2, 0.6), V3(-0.6, 0.2, -2.2), V3(0.6, 0.5, -2.8), eio(clamp(lt / d)), 50);
+  ans(0, { note: 'iron bar on an anvil glows and bends softly; chain-mail rings appear; BESI MENJADI LEMBUT (no person)', draw(lt, d, t) {
+    const g = eo(clamp(lt / 0.6)), k = eio(clamp((lt - 0.4) / 1.3)); FG.barMat.emissiveIntensity = 1.6 * g * (1 - 0.5 * k); FG.glow.intensity = 30 * g;
+    bendBar(FG, k); FG.rings.forEach((r, i) => { const s = eob(clamp((lt - 1.4 - i * 0.08) / 0.3)); r.visible = s > 0.01; r.scale.setScalar(Math.max(0.001, s)); });
+    popLab(FG.lab, clamp((lt - 0.9) / 0.4));
+    shoot(FG.scene, [], V3(-1.3, 2.9, 2.8), V3(-0.8, 2.5, 1.5), V3(0, 0.75, -3), null, eio(clamp(lt / d)), 50);
   } });
   ans(1, { note: 'bonfire turns cool: flames to blue-green light, flowers sprout (no person shown)', draw(lt, d, t) {
     const k = eio(clamp((lt - 0.5) / 1.2)), fire = new THREE.Color('#FF8A2A'), cool = new THREE.Color('#7FE0D0');

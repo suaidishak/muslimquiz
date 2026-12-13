@@ -4,10 +4,10 @@ NUM = ['pertama', 'kedua', 'ketiga', 'keempat', 'kelima']
 EPS = {
  6: dict(slug='ep06-kisah-para-nabi-2', title='Kisah Para Nabi 2', hook='KISAH PARA NABI', topic='kisah para nabi',
    tags='#KisahNabi #KisahParaNabi',
-   cover=('NABI MANA', 'DENGAR SEMUT?'), cover_img="kneeling on a sunny garden path, peering through a big magnifying glass at a neat line of tiny cute ants marching past his knee, one ant waving up at him; his eyes huge behind the glass, mouth open in amazement, holding a blank quiz paper under one arm",
+   cover=('NABI MANA', 'LEMBUTKAN BESI?'), cover_img="in a cosy kampung workshop with warm orange light, staring wide-eyed with a comic gasp at a thick iron rod on a wooden workbench that has magically bent into a soft curly loop like a noodle, glowing faintly golden; he pokes it carefully with one finger; a blank quiz paper tucked under his arm",
    qs=[
-    dict(q='Nabi manakah yang mendengar kata-kata seekor semut?', o=['Nabi Daud', 'Nabi Sulaiman', 'Nabi Musa', 'Nabi Isa'], a=1, src='Surah An-Naml 27:18-19',
-         say='Jawapannya B, Nabi Sulaiman alaihissalam. Surah An-Naml.', caps='Jawapannya B, | Nabi Sulaiman AS. | Surah An-Naml.'),
+    dict(q='Nabi manakah yang Allah lembutkan besi baginya?', o=['Nabi Sulaiman', 'Nabi Daud', 'Nabi Nuh', 'Nabi Idris'], a=1, src="Surah Saba' 34:10-11",
+         say="Jawapannya B, Nabi Daud alaihissalam. Surah Saba'.", caps="Jawapannya B, | Nabi Daud AS. | Surah Saba'."),
     dict(q='Api menjadi sejuk dan selamat untuk nabi manakah?', o=['Nabi Nuh', 'Nabi Hud', 'Nabi Ibrahim', 'Nabi Lut'], a=2, src='Surah Al-Anbiya 21:69',
          say='Jawapannya C, Nabi Ibrahim alaihissalam. Surah Al-Anbiya.', caps='Jawapannya C, | Nabi Ibrahim AS. | Surah Al-Anbiya.'),
     dict(q='Tongkat Nabi Musa AS bertukar menjadi apa?', o=['Burung', 'Singa', 'Ikan', 'Ular'], a=3, src='Surah Taha 20:20',

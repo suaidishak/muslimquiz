@@ -1,33 +1,33 @@
 {
- "duration": 89.585,
+ "duration": 89.308,
  "cues": [
   {
-   "t": 17.131,
+   "t": 17.363,
    "type": "whoosh",
    "gain": 0.5
   },
   {
-   "t": 33.324,
+   "t": 33.048,
    "type": "whoosh",
    "gain": 0.5
   },
   {
-   "t": 49.878,
+   "t": 49.602,
    "type": "whoosh",
    "gain": 0.5
   },
   {
-   "t": 65.833,
+   "t": 65.557,
    "type": "whoosh",
    "gain": 0.5
   },
   {
-   "t": 83.179,
+   "t": 82.903,
    "type": "whoosh",
    "gain": 0.5
   },
   {
-   "t": 86.3,
+   "t": 86.024,
    "type": "whoosh",
    "gain": 0.5
   }

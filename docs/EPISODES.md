@@ -74,7 +74,7 @@ Folder: `ep06-kisah-para-nabi-2/`
 
 | # | Soalan | A | B | C | D | Jawapan | Sumber (disemak) |
 |---|---|---|---|---|---|---|---|
-| 1 | Nabi manakah yang mendengar kata-kata seekor semut? | Nabi Daud | Nabi Sulaiman | Nabi Musa | Nabi Isa | **B** | Surah An-Naml 27:18-19 |
+| 1 | Nabi manakah yang Allah lembutkan besi baginya? | Nabi Sulaiman | Nabi Daud | Nabi Nuh | Nabi Idris | **B** | Surah Saba' 34:10-11 |
 | 2 | Api menjadi sejuk dan selamat untuk nabi manakah? | Nabi Nuh | Nabi Hud | Nabi Ibrahim | Nabi Lut | **C** | Surah Al-Anbiya 21:69 |
 | 3 | Tongkat Nabi Musa AS bertukar menjadi apa? | Burung | Singa | Ikan | Ular | **D** | Surah Taha 20:20 |
 | 4 | Unta betina menjadi mukjizat untuk nabi manakah? | Nabi Soleh | Nabi Hud | Nabi Syu'aib | Nabi Yusuf | **A** | Surah Al-A'raf 7:73 |

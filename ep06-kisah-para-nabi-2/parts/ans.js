@@ -1,6 +1,8 @@
-  ans(0, { note: 'ants march into their nest in a valley; SEMUT · AN-NAML', draw(lt, d, t) {
-    antTick(AV, t); popLab(AV.lab, clamp((lt - 0.5) / 0.4));
-    shoot(AV.scene, [], V3(-2.0, 1.3, 1.2), V3(-0.8, 1.2, 0.6), V3(-0.6, 0.2, -2.2), V3(0.6, 0.5, -2.8), eio(clamp(lt / d)), 50);
+  ans(0, { note: 'iron bar on an anvil glows and bends softly; chain-mail rings appear; BESI MENJADI LEMBUT (no person)', draw(lt, d, t) {
+    const g = eo(clamp(lt / 0.6)), k = eio(clamp((lt - 0.4) / 1.3)); FG.barMat.emissiveIntensity = 1.6 * g * (1 - 0.5 * k); FG.glow.intensity = 30 * g;
+    bendBar(FG, k); FG.rings.forEach((r, i) => { const s = eob(clamp((lt - 1.4 - i * 0.08) / 0.3)); r.visible = s > 0.01; r.scale.setScalar(Math.max(0.001, s)); });
+    popLab(FG.lab, clamp((lt - 0.9) / 0.4));
+    shoot(FG.scene, [], V3(-1.3, 2.9, 2.8), V3(-0.8, 2.5, 1.5), V3(0, 0.75, -3), null, eio(clamp(lt / d)), 50);
   } });
   ans(1, { note: 'bonfire turns cool: flames to blue-green light, flowers sprout (no person shown)', draw(lt, d, t) {
     const k = eio(clamp((lt - 0.5) / 1.2)), fire = new THREE.Color('#FF8A2A'), cool = new THREE.Color('#7FE0D0');

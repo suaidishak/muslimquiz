@@ -35,21 +35,25 @@ function bird({ col = '#1A1A1E', wing = col, beak = '#E0A030', crest = null, s =
   g.scale.setScalar(s); g.traverse((o) => { if (o.isMesh) o.castShadow = true; }); return g;
 }
 const flap = (b, t, sp = 14, amp = 0.7, base = 0) => b.wings.forEach((w, i) => (w.rotation.x = (i ? 1 : -1) * (base + Math.sin(t * sp) * amp)));
-// 1) ants march into their nest in a valley
-function antValley(E) {
-  const S = desert(E, { ground: '#B89A6A', rock: '#8E6E4A', seed: 91 }); setSky(S, 'day');
-  const mound = new THREE.Mesh(new THREE.SphereGeometry(1.2, 20, 12, 0, Math.PI * 2, 0, Math.PI / 2), mat({ color: '#9A7448', roughness: 1 })); mound.scale.y = 0.6; mound.position.set(1.5, 0, -3); S.scene.add(mound);
-  const hole = new THREE.Mesh(new THREE.CircleGeometry(0.22, 16), new THREE.MeshBasicMaterial({ color: '#1A120A' })); hole.position.set(1.5, 0.66, -2.75); hole.rotation.x = -1.0; S.scene.add(hole);
-  const am = mat({ color: '#2A1A12', roughness: 0.5 });
-  S.ants = Array.from({ length: 14 }, (_, i) => { const g = new THREE.Group();
-    [0, 0.11, 0.22].forEach((x, k) => { const b = new THREE.Mesh(new THREE.SphereGeometry(k === 1 ? 0.045 : 0.065, 10, 8), am); b.position.x = x; b.scale.set(1.3, 0.9, 1); g.add(b); });
-    g.legs = [-1, 1].flatMap((z) => [0.06, 0.11, 0.16].map((x) => { const l = new THREE.Mesh(new THREE.CylinderGeometry(0.008, 0.008, 0.14, 4), am); l.position.set(x, -0.03, z * 0.07); l.rotation.x = z * 0.9; g.add(l); return l; }));
-    g.position.y = 0.05; g.scale.setScalar(0.75); S.scene.add(g); return g; });
-  S.lab = sprite('lbAnt', 'SEMUT · AN-NAML', '#2E5E4E', 2.4, 0.6); S.lab.position.set(0, 1.2, -3.2); S.scene.add(S.lab);
+// 1) an iron bar on an anvil glows, bends softly like a ribbon, and chain-mail rings appear (no person shown)
+function forgeSet(E) {
+  const S = skyScene(E, 'dusk', { ground: '#9A8468', rock: '#6E5A46', seed: 91 });
+  const dk = mat({ color: '#3A3C42', metalness: 0.6, roughness: 0.45 });
+  const base = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.6, 0.9, 10), mat({ color: '#6A4A2A' })); base.position.set(0, 0.45, -3); S.scene.add(base);
+  const body = new THREE.Mesh(new THREE.BoxGeometry(1.4, 0.4, 0.5), dk); body.position.set(0, 1.1, -3); S.scene.add(body);
+  const horn = new THREE.Mesh(new THREE.ConeGeometry(0.2, 0.7, 10), dk); horn.rotation.z = Math.PI / 2; horn.position.set(-1.05, 1.18, -3); S.scene.add(horn);
+  S.barCurve = new THREE.CatmullRomCurve3(Array.from({ length: 24 }, (_, i) => V3(i * 0.07 - 0.8, 0, 0)));
+  S.barMat = new THREE.MeshStandardMaterial({ color: '#5A5C62', emissive: '#FF6A1A', emissiveIntensity: 0, metalness: 0.5, roughness: 0.4 });
+  S.bar = new THREE.Mesh(new THREE.TubeGeometry(S.barCurve, 40, 0.07, 10), S.barMat); S.bar.position.set(0, 1.38, -3); S.scene.add(S.bar);
+  S.glow = new THREE.PointLight('#FF8A3A', 0, 6, 1.5); S.glow.position.set(0, 1.9, -2.4); S.scene.add(S.glow);
+  const rm = mat({ color: '#B8BCC4', metalness: 0.8, roughness: 0.3 });
+  S.rings = Array.from({ length: 9 }, (_, i) => { const r = new THREE.Mesh(new THREE.TorusGeometry(0.13, 0.025, 8, 20), rm); const c = i % 3, w = Math.floor(i / 3);
+    r.position.set(-0.2 + c * 0.2, 0.62 + w * 0.17, -2.68); r.rotation.y = (c + w) % 2 ? 0.9 : -0.9; S.scene.add(r); r.visible = false; return r; });
+  S.lab = sprite('lbBesi', 'BESI MENJADI LEMBUT', '#2E5E4E');
   return S;
 }
-function antTick(S, t) { S.ants.forEach((g, i) => { const u = ((t * 0.12 + i / S.ants.length) % 1), x = -4 + u * 5.5, z = -1.2 - u * 1.6 + Math.sin(u * 9) * 0.25;
-  g.position.x = x; g.position.z = z; g.rotation.y = Math.atan2(-(-1.6 + Math.cos(u * 9) * 2.25), 5.5) * 0 + 0.28; g.visible = u < 0.97; g.legs.forEach((l, k) => (l.rotation.z = Math.sin(t * 30 + k * 2) * 0.5)); }); }
+function bendBar(S, k) { S.barCurve.points.forEach((v, i) => { const u = i / 23, e = 2 * u - 1; v.set(u * 1.8 - 0.9, -0.55 * k * Math.max(0, Math.abs(e) - 0.35) ** 1.3, Math.sin(u * Math.PI * 3) * 0.28 * k); });
+  S.bar.geometry.dispose(); S.bar.geometry = new THREE.TubeGeometry(S.barCurve, 60, 0.07, 10); }
 // 2) a bonfire that turns cool: flames to blue-green light, flowers sprout around
 function fireSet(E) {
   const S = skyScene(E, 'night', { ground: '#6A5A48', rock: '#4A3E32', seed: 93 });

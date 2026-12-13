@@ -173,12 +173,12 @@ Kuiz Muslim #6 akan datang, in syaa Allah.
 ```
 🧠 Kuiz Muslim #6: Kisah Para Nabi 2
 
-Nabi mana yang dengar kata-kata semut? Tongkat siapa bertukar jadi ular? 🐜 5 soalan, 5 saat setiap satu. Jawab dulu sebelum jawapan keluar! ⏳
+Nabi mana yang Allah lembutkan besi baginya? Tongkat siapa bertukar jadi ular? 🔥 5 soalan, 5 saat setiap satu. Jawab dulu sebelum jawapan keluar! ⏳
 
 Tulis markah anda di komen: ?/5 👇
 
 📚 Sumber jawapan:
-1️⃣ Surah An-Naml 27:18-19
+1️⃣ Surah Saba' 34:10-11
 2️⃣ Surah Al-Anbiya 21:69
 3️⃣ Surah Taha 20:20
 4️⃣ Surah Al-A'raf 7:73
