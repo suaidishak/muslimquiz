@@ -1,0 +1,21 @@
+# secrets: never commit
+.revolab_key
+.env
+*.key
+
+# heavy or regenerable media (rebuild with the pipeline)
+**/renders/*.mp4
+**/rv/
+**/data/*.wav
+**/review/
+cover-concepts/ai/
+**/cover_raw.png
+
+# third-party reference frames and unrelated notes (not ours to publish)
+reference/
+blocky-story-shorts-3d-style-prompt.md
+
+# system
+.DS_Store
+__pycache__/
+node_modules/

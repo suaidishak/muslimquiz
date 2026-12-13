@@ -1,0 +1,19 @@
+{ "title": "Kuiz Muslim #1: Rukun Islam & Rukun Iman", "voice": "revolab:ahmad-642668a6", "lead": 0.2, "outro": 0.6, "gap": 0.25, "music": "none",
+ "sources": ["Sahih al-Bukhari 8; Sahih Muslim 16 (Ibn Umar RA): Islam dibina atas lima perkara",
+  "Sahih Muslim 8 (hadis Jibril, Umar RA): iman kepada Allah, malaikat, kitab, rasul, hari akhirat, qadar baik dan buruk",
+  "Surah Ali 'Imran 3:97: kewajipan haji atas sesiapa yang mampu sampai ke Baitullah",
+  "Surah Al-Ma'idah 5:46: Kami berikan kepadanya (Nabi Isa AS) Kitab Injil"],
+ "lines": [
+  { "text": "Kuiz Muslim! Lima soalan tentang Rukun Islam dan Rukun Iman. Berapa yang anda boleh jawab?", "caps": "Kuiz Muslim! | Lima soalan | tentang Rukun Islam | dan Rukun Iman. | Berapa yang | anda boleh jawab?" },
+  { "text": "Soalan pertama. Berapakah bilangan Rukun Islam? A, empat. B, lima. C, enam. D, tujuh.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya B, lima. Sahih al-Bukhari, hadis nombor lapan.", "caps": "Jawapannya B, | lima. | Sahih al-Bukhari, | hadis nombor lapan.", "gap": 0.5 },
+  { "text": "Soalan kedua. Berapakah bilangan Rukun Iman? A, enam. B, lima. C, tujuh. D, empat.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya A, enam. Seperti dalam hadis Jibril, riwayat Sahih Muslim.", "caps": "Jawapannya A, | enam. | Seperti dalam | hadis Jibril, | riwayat Sahih Muslim.", "gap": 0.5 },
+  { "text": "Soalan ketiga. Yang manakah bukan Rukun Iman? A, beriman kepada malaikat. B, beriman kepada qada' dan qadar. C, menunaikan haji. D, beriman kepada hari akhirat.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya C. Menunaikan haji ialah Rukun Islam, bukan Rukun Iman.", "caps": "Jawapannya C. | Menunaikan haji | ialah Rukun Islam, | bukan Rukun Iman.", "gap": 0.5 },
+  { "text": "Soalan keempat. Rukun Islam manakah yang Allah wajibkan atas sesiapa yang mampu sampai ke Baitullah? A, solat. B, zakat. C, puasa. D, haji.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya D, haji. Surah Ali Imran, ayat sembilan puluh tujuh.", "caps": "Jawapannya D, | haji. | Surah Ali Imran, | ayat sembilan | puluh tujuh.", "gap": 0.5 },
+  { "text": "Soalan kelima. Kitab apakah yang Allah berikan kepada Nabi Isa alaihissalam? A, Zabur. B, Injil. C, Taurat. D, Suhuf.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya B, Injil. Surah Al-Maidah, ayat empat puluh enam.", "caps": "Jawapannya B, | Injil. | Surah Al-Maidah, | ayat empat | puluh enam.", "gap": 0.5 },
+  { "text": "Berapa markah anda? Tulis di ruangan komen.", "caps": "Berapa markah anda? | Tulis di | ruangan komen." }
+ ] }

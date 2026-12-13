@@ -1,0 +1,78 @@
+{
+ "duration": 99.717,
+ "voice": "clips:clips",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Kuiz Muslim! Lima soalan tentang solat. Berapa yang anda boleh jawab?",
+   "start": 0.2,
+   "end": 3.973
+  },
+  {
+   "i": 1,
+   "text": "Soalan pertama. Berapakah solat fardu sehari semalam? A, tiga. B, empat. C, enam. D, lima.",
+   "start": 4.223,
+   "end": 11.726
+  },
+  {
+   "i": 2,
+   "text": "Jawapannya D, lima waktu. Sahih al-Bukhari, hadis nombor tiga ratus empat puluh sembilan.",
+   "start": 17.026,
+   "end": 21.411
+  },
+  {
+   "i": 3,
+   "text": "Soalan kedua. Pada peristiwa apakah solat lima waktu difardukan? A, Hijrah. B, Isra' Mi'raj. C, Perang Badar. D, Pembukaan Makkah.",
+   "start": 21.911,
+   "end": 30.75
+  },
+  {
+   "i": 4,
+   "text": "Jawapannya B, peristiwa Isra' Mi'raj. Juga dalam Sahih al-Bukhari.",
+   "start": 36.05,
+   "end": 39.675
+  },
+  {
+   "i": 5,
+   "text": "Soalan ketiga. Ke arah manakah umat Islam menghadap ketika solat? A, Masjidil Haram. B, Masjid Nabawi. C, Masjidil Aqsa. D, Masjid Quba.",
+   "start": 40.175,
+   "end": 48.565
+  },
+  {
+   "i": 6,
+   "text": "Jawapannya A, Masjidil Haram, tempat letaknya Kaabah. Surah Al-Baqarah, ayat seratus empat puluh empat.",
+   "start": 53.865,
+   "end": 58.93
+  },
+  {
+   "i": 7,
+   "text": "Soalan keempat. Solat berjemaah lebih baik daripada solat bersendirian sebanyak berapa darjat? A, tujuh. B, sepuluh. C, dua puluh tujuh. D, tujuh puluh.",
+   "start": 59.43,
+   "end": 69.383
+  },
+  {
+   "i": 8,
+   "text": "Jawapannya C, dua puluh tujuh darjat. Riwayat Bukhari dan Muslim.",
+   "start": 74.683,
+   "end": 78.106
+  },
+  {
+   "i": 9,
+   "text": "Soalan kelima. Dua solat manakah yang paling berat bagi orang munafik? A, Zohor dan Asar. B, Maghrib dan Isyak. C, Asar dan Maghrib. D, Isyak dan Subuh.",
+   "start": 78.606,
+   "end": 87.453
+  },
+  {
+   "i": 10,
+   "text": "Jawapannya D, Isyak dan Subuh. Riwayat Bukhari dan Muslim.",
+   "start": 92.753,
+   "end": 95.934
+  },
+  {
+   "i": 11,
+   "text": "Berapa markah anda? Tulis di ruangan komen.",
+   "start": 96.434,
+   "end": 98.867
+  }
+ ]
+}

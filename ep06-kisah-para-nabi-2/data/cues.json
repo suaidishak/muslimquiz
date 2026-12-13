@@ -1,0 +1,35 @@
+{
+ "duration": 89.585,
+ "cues": [
+  {
+   "t": 17.131,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 33.324,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 49.878,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 65.833,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 83.179,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 86.3,
+   "type": "whoosh",
+   "gain": 0.5
+  }
+ ]
+}

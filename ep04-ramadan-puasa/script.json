@@ -1,0 +1,18 @@
+{ "title": "Kuiz Muslim #4: Ramadan & Puasa", "voice": "revolab:ahmad-642668a6", "lead": 0.2, "outro": 0.6, "gap": 0.25, "music": "none",
+ "sources": ["Surah Al-Baqarah 2:183: kamu diwajibkan berpuasa", "Surah Al-Baqarah 2:185: bulan Ramadan yang padanya diturunkan Al-Quran",
+  "Surah Al-Qadr 97:3: Lailatul Qadar lebih baik daripada seribu bulan", "Sahih al-Bukhari 1896; Sahih Muslim 1152 (Sahl bin Sa'd RA): pintu Ar-Rayyan",
+  "Sahih al-Bukhari 1923; Sahih Muslim 1095 (Anas RA): pada sahur itu ada keberkatan"],
+ "lines": [
+  { "text": "Kuiz Muslim! Lima soalan tentang Ramadan dan puasa. Berapa yang anda boleh jawab?", "caps": "Kuiz Muslim! | Lima soalan | tentang Ramadan | dan puasa. | Berapa yang | anda boleh jawab?" },
+  { "text": "Soalan pertama. Ayat yang mewajibkan puasa ke atas orang beriman terdapat dalam surah apa? A, Ali Imran. B, An-Nisa. C, Al-Baqarah. D, Al-Maidah.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya C, Surah Al-Baqarah, ayat seratus lapan puluh tiga.", "caps": "Jawapannya C, | Surah Al-Baqarah, | ayat 183.", "gap": 0.5 },
+  { "text": "Soalan kedua. Al-Quran diturunkan pada bulan apa? A, Syaaban. B, Rejab. C, Syawal. D, Ramadan.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya D, bulan Ramadan. Surah Al-Baqarah, ayat seratus lapan puluh lima.", "caps": "Jawapannya D, | bulan Ramadan. | Surah Al-Baqarah, | ayat 185.", "gap": 0.5 },
+  { "text": "Soalan ketiga. Lailatul Qadar lebih baik daripada berapa bulan? A, seratus. B, seribu. C, tujuh puluh. D, sepuluh ribu.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya B, seribu bulan. Surah Al-Qadr, ayat tiga.", "caps": "Jawapannya B, | seribu bulan. | Surah Al-Qadr, | ayat 3.", "gap": 0.5 },
+  { "text": "Soalan keempat. Apakah nama pintu syurga yang khas untuk orang berpuasa? A, Ar-Rayyan. B, Al-Firdaus. C, As-Salam. D, Al-Kautsar.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya A, Ar-Rayyan. Riwayat Bukhari dan Muslim.", "caps": "Jawapannya A, | Ar-Rayyan. | Riwayat Bukhari | dan Muslim.", "gap": 0.5 },
+  { "text": "Soalan kelima. Menurut hadis, apakah yang ada pada makanan sahur? A, kekuatan. B, kenyang. C, keberkatan. D, kesihatan.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya C, keberkatan. Riwayat Bukhari dan Muslim.", "caps": "Jawapannya C, | keberkatan. | Riwayat Bukhari | dan Muslim.", "gap": 0.5 },
+  { "text": "Berapa markah anda? Tulis di ruangan komen.", "caps": "Berapa markah anda? | Tulis di | ruangan komen." }
+ ] }

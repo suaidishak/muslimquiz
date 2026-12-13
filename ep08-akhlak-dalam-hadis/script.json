@@ -1,0 +1,75 @@
+{
+ "title": "Kuiz Muslim #8: Akhlak dalam Hadis",
+ "voice": "revolab:ahmad-642668a6",
+ "lead": 0.2,
+ "outro": 0.6,
+ "gap": 0.25,
+ "music": "none",
+ "sources": [
+  "Sahih al-Bukhari 6021 · Sahih Muslim 1005",
+  "Sahih al-Bukhari 6114 · Sahih Muslim 2609",
+  "Sahih al-Bukhari 6018 · Sahih Muslim 47",
+  "Sahih al-Bukhari 13 · Sahih Muslim 45",
+  "Sahih al-Bukhari 5971 · Sahih Muslim 2548"
+ ],
+ "lines": [
+  {
+   "text": "Kuiz Muslim! Lima soalan tentang akhlak dalam hadis. Berapa yang anda boleh jawab?",
+   "caps": "Kuiz Muslim! | Lima soalan | tentang akhlak dalam hadis. | Berapa yang | anda boleh jawab?"
+  },
+  {
+   "text": "Soalan pertama. Menurut hadis, setiap kebaikan adalah? A, Pahala. B, Amanah. C, Sedekah. D, Ibadah.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya C, sedekah. Riwayat Bukhari dan Muslim.",
+   "caps": "Jawapannya C, | sedekah. | Riwayat Bukhari | dan Muslim.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan kedua. Orang yang kuat ialah orang yang dapat mengawal dirinya ketika? A, Lapar. B, Marah. C, Takut. D, Sedih.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya B, ketika marah. Riwayat Bukhari dan Muslim.",
+   "caps": "Jawapannya B, | ketika marah. | Riwayat Bukhari | dan Muslim.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan ketiga. Sesiapa beriman kepada Allah dan hari akhirat, hendaklah berkata baik atau? A, Diam. B, Pergi. C, Tidur. D, Senyum.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya A, diam. Riwayat Bukhari dan Muslim.",
+   "caps": "Jawapannya A, | diam. | Riwayat Bukhari | dan Muslim.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan keempat. Tidak sempurna iman sehingga dia menyukai untuk saudaranya apa yang dia suka untuk? A, Ibunya. B, Hartanya. C, Anaknya. D, Dirinya sendiri.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya D, untuk dirinya sendiri. Riwayat Bukhari dan Muslim.",
+   "caps": "Jawapannya D, | untuk dirinya sendiri. | Riwayat Bukhari | dan Muslim.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan kelima. Siapakah yang paling berhak dilayan dengan baik oleh kita? A, Ayah. B, Ibu. C, Guru. D, Jiran.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya B, ibu. Disebut tiga kali. Riwayat Bukhari dan Muslim.",
+   "caps": "Jawapannya B, | ibu. | Disebut tiga kali. | Riwayat Bukhari | dan Muslim.",
+   "gap": 0.5
+  },
+  {
+   "text": "Berapa markah anda? Tulis di ruangan komen.",
+   "caps": "Berapa markah anda? | Tulis di | ruangan komen."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "duration": 96.392,
+ "voice": "clips:clips",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Kuiz Muslim! Lima soalan tentang masjid dan tanah suci. Berapa yang anda boleh jawab?",
+   "start": 0.2,
+   "end": 4.597
+  },
+  {
+   "i": 1,
+   "text": "Soalan pertama. Rumah ibadat pertama yang dibina untuk manusia terletak di mana? A, Madinah. B, Baitulmaqdis. C, Makkah. D, Taif.",
+   "start": 4.847,
+   "end": 13.33
+  },
+  {
+   "i": 2,
+   "text": "Jawapannya C, di Makkah. Surah Ali Imran.",
+   "start": 18.63,
+   "end": 21.54
+  },
+  {
+   "i": 3,
+   "text": "Soalan kedua. Masjid manakah tidak termasuk tiga masjid yang digalakkan untuk bermusafir ke sana? A, Masjidil Haram. B, Masjid Nabawi. C, Masjid Quba. D, Masjidil Aqsa.",
+   "start": 22.04,
+   "end": 31.532
+  },
+  {
+   "i": 4,
+   "text": "Jawapannya C, Masjid Quba. Riwayat Bukhari dan Muslim.",
+   "start": 36.832,
+   "end": 39.548
+  },
+  {
+   "i": 5,
+   "text": "Soalan ketiga. Solat di Masjid Nabawi lebih baik daripada berapa solat di masjid lain? A, seratus. B, seribu. C, lima ratus. D, dua puluh tujuh.",
+   "start": 40.048,
+   "end": 49.842
+  },
+  {
+   "i": 6,
+   "text": "Jawapannya B, seribu solat, kecuali Masjidil Haram. Riwayat Bukhari dan Muslim.",
+   "start": 55.142,
+   "end": 59.304
+  },
+  {
+   "i": 7,
+   "text": "Soalan keempat. Peristiwa Israk adalah dari Masjidil Haram ke masjid apa? A, Masjid Quba. B, Masjid Nabawi. C, Masjid Qiblatain. D, Masjidil Aqsa.",
+   "start": 59.804,
+   "end": 68.449
+  },
+  {
+   "i": 8,
+   "text": "Jawapannya D, Masjidil Aqsa. Surah Al-Isra'.",
+   "start": 73.749,
+   "end": 76.012
+  },
+  {
+   "i": 9,
+   "text": "Soalan kelima. Di manakah kiblat pertama umat Islam? A, Baitulmaqdis. B, Makkah. C, Madinah. D, Taif.",
+   "start": 76.512,
+   "end": 84.304
+  },
+  {
+   "i": 10,
+   "text": "Jawapannya A, Baitulmaqdis. Sahih al-Bukhari.",
+   "start": 89.604,
+   "end": 92.398
+  },
+  {
+   "i": 11,
+   "text": "Berapa markah anda? Tulis di ruangan komen.",
+   "start": 92.898,
+   "end": 95.542
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{ "title": "Kuiz Muslim #2: Kisah Para Nabi", "voice": "revolab:ahmad-642668a6", "lead": 0.2, "outro": 0.6, "gap": 0.25, "music": "none",
+ "sources": ["Surah As-Saffat 37:139-142: Nabi Yunus AS ditelan oleh ikan besar",
+  "Surah Hud 11:36-37: Nabi Nuh AS diperintah membuat bahtera",
+  "Surah Al-Baqarah 2:127: Nabi Ibrahim AS bersama Nabi Ismail AS meninggikan asas Baitullah",
+  "Surah An-Naml 27:18-19: Nabi Sulaiman AS tersenyum mendengar kata-kata semut",
+  "Surah Al-Isra' 17:55: Kami telah memberikan Kitab Zabur kepada Nabi Daud AS"],
+ "lines": [
+  { "text": "Kuiz Muslim! Lima soalan tentang kisah para nabi. Berapa yang anda boleh jawab?", "caps": "Kuiz Muslim! | Lima soalan | tentang kisah | para nabi. | Berapa yang | anda boleh jawab?" },
+  { "text": "Soalan pertama. Nabi manakah yang ditelan oleh ikan besar? A, Nabi Musa. B, Nabi Nuh. C, Nabi Yunus. D, Nabi Isa.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya C, Nabi Yunus alaihissalam. Surah As-Saffat, ayat seratus tiga puluh sembilan hingga seratus empat puluh dua.", "caps": "Jawapannya C, | Nabi Yunus (AS). | Surah As-Saffat, | ayat 139 | hingga 142.", "gap": 0.5 },
+  { "text": "Soalan kedua. Nabi manakah yang Allah perintahkan membina bahtera? A, Nabi Nuh. B, Nabi Ibrahim. C, Nabi Daud. D, Nabi Yusuf.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya A, Nabi Nuh alaihissalam. Surah Hud, ayat tiga puluh tujuh.", "caps": "Jawapannya A, | Nabi Nuh (AS). | Surah Hud, | ayat 37.", "gap": 0.5 },
+  { "text": "Soalan ketiga. Siapakah yang meninggikan asas Kaabah bersama Nabi Ismail? A, Nabi Ishak. B, Nabi Musa. C, Nabi Yaakub. D, Nabi Ibrahim.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya D, Nabi Ibrahim alaihissalam. Surah Al-Baqarah, ayat seratus dua puluh tujuh.", "caps": "Jawapannya D, | Nabi Ibrahim (AS). | Surah Al-Baqarah, | ayat 127.", "gap": 0.5 },
+  { "text": "Soalan keempat. Nabi manakah yang tersenyum mendengar kata-kata seekor semut? A, Nabi Daud. B, Nabi Sulaiman. C, Nabi Yunus. D, Nabi Hud.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya B, Nabi Sulaiman alaihissalam. Surah An-Naml, ayat lapan belas dan sembilan belas.", "caps": "Jawapannya B, | Nabi Sulaiman (AS). | Surah An-Naml, | ayat 18 | dan 19.", "gap": 0.5 },
+  { "text": "Soalan kelima. Kitab Zabur diberikan kepada nabi yang mana? A, Nabi Musa. B, Nabi Isa. C, Nabi Daud. D, Nabi Ibrahim.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya C, Nabi Daud alaihissalam. Surah Al-Isra, ayat lima puluh lima.", "caps": "Jawapannya C, | Nabi Daud (AS). | Surah Al-Isra', | ayat 55.", "gap": 0.5 },
+  { "text": "Berapa markah anda? Tulis di ruangan komen.", "caps": "Berapa markah anda? | Tulis di | ruangan komen." }
+ ] }

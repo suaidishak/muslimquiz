@@ -1,0 +1,75 @@
+{
+ "title": "Kuiz Muslim #10: Kalendar Islam",
+ "voice": "revolab:ahmad-642668a6",
+ "lead": 0.2,
+ "outro": 0.6,
+ "gap": 0.25,
+ "music": "none",
+ "sources": [
+  "Surah At-Taubah 9:36",
+  "Surah At-Taubah 9:36",
+  "Sahih Muslim 1162",
+  "Sahih al-Bukhari 3934",
+  "Surah Al-Baqarah 2:189"
+ ],
+ "lines": [
+  {
+   "text": "Kuiz Muslim! Lima soalan tentang kalendar Islam. Berapa yang anda boleh jawab?",
+   "caps": "Kuiz Muslim! | Lima soalan | tentang kalendar Islam. | Berapa yang | anda boleh jawab?"
+  },
+  {
+   "text": "Soalan pertama. Berapakah bilangan bulan di sisi Allah? A, sepuluh. B, sebelas. C, dua belas. D, tiga belas.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya C, dua belas bulan. Surah At-Taubah.",
+   "caps": "Jawapannya C, | dua belas bulan. | Surah At-Taubah.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan kedua. Berapakah bilangan bulan haram? A, empat. B, tiga. C, dua. D, enam.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya A, empat bulan. Surah At-Taubah, ayat yang sama.",
+   "caps": "Jawapannya A, | empat bulan. | Surah At-Taubah, | ayat yang sama.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan ketiga. Puasa hari Asyura menghapuskan dosa untuk tempoh berapa lama? A, Sebulan. B, Seminggu. C, Dua tahun. D, Setahun yang lalu.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya D, setahun yang lalu. Sahih Muslim.",
+   "caps": "Jawapannya D, | setahun yang lalu. | Sahih Muslim.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan keempat. Kiraan tahun Hijrah bermula daripada peristiwa apa? A, Hijrah ke Madinah. B, Kelahiran Nabi. C, Turunnya wahyu. D, Pembukaan Makkah.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya A, Hijrah ke Madinah. Sahih al-Bukhari.",
+   "caps": "Jawapannya A, | Hijrah ke Madinah. | Sahih al-Bukhari.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan kelima. Kalendar Islam berpandukan peredaran apa? A, Matahari. B, Bulan. C, Bintang. D, Musim.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya B, peredaran bulan. Surah Al-Baqarah.",
+   "caps": "Jawapannya B, | peredaran bulan. | Surah Al-Baqarah.",
+   "gap": 0.5
+  },
+  {
+   "text": "Berapa markah anda? Tulis di ruangan komen.",
+   "caps": "Berapa markah anda? | Tulis di | ruangan komen."
+  }
+ ]
+}

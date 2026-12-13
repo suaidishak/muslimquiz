@@ -1,0 +1,75 @@
+{
+ "title": "Kuiz Muslim #7: Haiwan dalam Al-Quran",
+ "voice": "revolab:ahmad-642668a6",
+ "lead": 0.2,
+ "outro": 0.6,
+ "gap": 0.25,
+ "music": "none",
+ "sources": [
+  "Surah Al-Ma'idah 5:31",
+  "Surah An-Naml 27:20-22",
+  "Surah Al-Fil 105:3",
+  "Surah Al-'Ankabut 29:41",
+  "Surah Al-Kahf 18:18"
+ ],
+ "lines": [
+  {
+   "text": "Kuiz Muslim! Lima soalan tentang haiwan dalam Al-Quran. Berapa yang anda boleh jawab?",
+   "caps": "Kuiz Muslim! | Lima soalan | tentang haiwan dalam Al-Quran. | Berapa yang | anda boleh jawab?"
+  },
+  {
+   "text": "Soalan pertama. Haiwan manakah yang menunjukkan cara menimbus mayat kepada anak Nabi Adam? A, Merpati. B, Gagak. C, Helang. D, Hud-hud.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya B, burung gagak. Surah Al-Ma'idah.",
+   "caps": "Jawapannya B, | burung gagak. | Surah Al-Ma'idah.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan kedua. Burung manakah yang membawa berita negeri Saba' kepada Nabi Sulaiman alaihissalam? A, Hud-hud. B, Gagak. C, Merpati. D, Ababil.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya A, burung hud-hud. Surah An-Naml.",
+   "caps": "Jawapannya A, | burung hud-hud. | Surah An-Naml.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan ketiga. Tentera bergajah diserang oleh burung apa? A, Hud-hud. B, Gagak. C, Ababil. D, Helang.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya C, burung Ababil. Surah Al-Fil.",
+   "caps": "Jawapannya C, | burung Ababil. | Surah Al-Fil.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan keempat. Rumah haiwan manakah yang disebut rumah paling lemah? A, Semut. B, Lebah. C, Burung. D, Labah-labah.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya D, labah-labah. Surah Al-Ankabut.",
+   "caps": "Jawapannya D, | labah-labah. | Surah Al-'Ankabut.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan kelima. Haiwan apakah yang menemani pemuda Ashabul Kahfi di pintu gua? A, Kucing. B, Anjing. C, Kambing. D, Unta.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya B, seekor anjing. Surah Al-Kahfi.",
+   "caps": "Jawapannya B, | seekor anjing. | Surah Al-Kahfi.",
+   "gap": 0.5
+  },
+  {
+   "text": "Berapa markah anda? Tulis di ruangan komen.",
+   "caps": "Berapa markah anda? | Tulis di | ruangan komen."
+  }
+ ]
+}

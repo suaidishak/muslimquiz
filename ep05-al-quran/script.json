@@ -1,0 +1,17 @@
+{ "title": "Kuiz Muslim #5: Al-Quran", "voice": "revolab:ahmad-642668a6", "lead": 0.2, "outro": 0.6, "gap": 0.25, "music": "none",
+ "sources": ["Sahih al-Bukhari 4704; Surah Al-Hijr 15:87: Ummul Quran ialah Al-Fatihah", "Sahih al-Bukhari 5013; Sahih Muslim 811: Al-Ikhlas menyamai sepertiga Al-Quran",
+  "Sahih Muslim 810: ayat paling agung ialah Ayat Kursi (2:255)", "Sahih al-Bukhari 3; Surah Al-'Alaq 96:1: wahyu pertama", "Surah An-Nahl 16:68: Tuhanmu memberi ilham kepada lebah"],
+ "lines": [
+  { "text": "Kuiz Muslim! Lima soalan tentang Al-Quran. Berapa yang anda boleh jawab?", "caps": "Kuiz Muslim! | Lima soalan | tentang Al-Quran. | Berapa yang | anda boleh jawab?" },
+  { "text": "Soalan pertama. Surah manakah yang digelar Ummul Quran, atau Ibu Al-Quran? A, Al-Ikhlas. B, Al-Fatihah. C, Yasin. D, Al-Baqarah.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya B, Surah Al-Fatihah. Sahih al-Bukhari.", "caps": "Jawapannya B, | Surah Al-Fatihah. | Sahih al-Bukhari.", "gap": 0.5 },
+  { "text": "Soalan kedua. Surah manakah yang menyamai sepertiga Al-Quran? A, Al-Kafirun. B, An-Nas. C, Al-Ikhlas. D, Al-Falaq.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya C, Surah Al-Ikhlas. Riwayat Bukhari dan Muslim.", "caps": "Jawapannya C, | Surah Al-Ikhlas. | Riwayat Bukhari | dan Muslim.", "gap": 0.5 },
+  { "text": "Soalan ketiga. Apakah ayat yang paling agung dalam Al-Quran? A, Ayat Kursi. B, Ayat Seribu Dinar. C, ayat terakhir Al-Baqarah. D, ayat pertama Al-Fatihah.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya A, Ayat Kursi. Sahih Muslim.", "caps": "Jawapannya A, | Ayat Kursi. | Sahih Muslim.", "gap": 0.5 },
+  { "text": "Soalan keempat. Wahyu pertama, Iqra', terdapat dalam surah apa? A, Al-Fatihah. B, Al-Muddaththir. C, Al-Muzzammil. D, Al-Alaq.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya D, Surah Al-Alaq. Sahih al-Bukhari, hadis nombor tiga.", "caps": "Jawapannya D, | Surah Al-'Alaq. | Sahih al-Bukhari, | hadis nombor 3.", "gap": 0.5 },
+  { "text": "Soalan kelima. Surah manakah yang dinamakan sempena lebah? A, An-Naml. B, An-Nahl. C, Al-Ankabut. D, Al-Fil.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya B, Surah An-Nahl. An-Naml pula bermaksud semut.", "caps": "Jawapannya B, | Surah An-Nahl. | An-Naml pula | bermaksud semut.", "gap": 0.5 },
+  { "text": "Berapa markah anda? Tulis di ruangan komen.", "caps": "Berapa markah anda? | Tulis di | ruangan komen." }
+ ] }

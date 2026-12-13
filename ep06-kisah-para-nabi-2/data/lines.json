@@ -1,0 +1,78 @@
+{
+ "duration": 89.585,
+ "voice": "clips:clips",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Kuiz Muslim! Lima soalan tentang kisah para nabi. Berapa yang anda boleh jawab?",
+   "start": 0.2,
+   "end": 4.398
+  },
+  {
+   "i": 1,
+   "text": "Soalan pertama. Nabi manakah yang mendengar kata-kata seekor semut? A, Nabi Daud. B, Nabi Sulaiman. C, Nabi Musa. D, Nabi Isa.",
+   "start": 4.648,
+   "end": 11.891
+  },
+  {
+   "i": 2,
+   "text": "Jawapannya B, Nabi Sulaiman alaihissalam. Surah An-Naml.",
+   "start": 17.191,
+   "end": 20.519
+  },
+  {
+   "i": 3,
+   "text": "Soalan kedua. Api menjadi sejuk dan selamat untuk nabi manakah? A, Nabi Nuh. B, Nabi Hud. C, Nabi Ibrahim. D, Nabi Lut.",
+   "start": 21.019,
+   "end": 28.084
+  },
+  {
+   "i": 4,
+   "text": "Jawapannya C, Nabi Ibrahim alaihissalam. Surah Al-Anbiya.",
+   "start": 33.384,
+   "end": 36.448
+  },
+  {
+   "i": 5,
+   "text": "Soalan ketiga. Tongkat Nabi Musa alaihissalam bertukar menjadi apa? A, Burung. B, Singa. C, Ikan. D, Ular.",
+   "start": 36.948,
+   "end": 44.638
+  },
+  {
+   "i": 6,
+   "text": "Jawapannya D, seekor ular. Surah Taha.",
+   "start": 49.938,
+   "end": 52.763
+  },
+  {
+   "i": 7,
+   "text": "Soalan keempat. Unta betina menjadi mukjizat untuk nabi manakah? A, Nabi Soleh. B, Nabi Hud. C, Nabi Syu'aib. D, Nabi Yusuf.",
+   "start": 53.263,
+   "end": 60.593
+  },
+  {
+   "i": 8,
+   "text": "Jawapannya A, Nabi Soleh alaihissalam. Surah Al-A'raf.",
+   "start": 65.893,
+   "end": 69.03
+  },
+  {
+   "i": 9,
+   "text": "Soalan kelima. Nabi Yusuf alaihissalam dicampak oleh saudara-saudaranya ke dalam apa? A, Sungai. B, Perigi. C, Gua. D, Laut.",
+   "start": 69.53,
+   "end": 77.939
+  },
+  {
+   "i": 10,
+   "text": "Jawapannya B, ke dalam perigi. Surah Yusuf.",
+   "start": 83.239,
+   "end": 85.86
+  },
+  {
+   "i": 11,
+   "text": "Berapa markah anda? Tulis di ruangan komen.",
+   "start": 86.36,
+   "end": 88.735
+  }
+ ]
+}

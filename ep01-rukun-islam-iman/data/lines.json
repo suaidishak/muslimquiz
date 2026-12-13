@@ -1,0 +1,78 @@
+{
+ "duration": 94.729,
+ "voice": "clips:clips",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Kuiz Muslim! Lima soalan tentang Rukun Islam dan Rukun Iman. Berapa yang anda boleh jawab?",
+   "start": 0.2,
+   "end": 4.6
+  },
+  {
+   "i": 1,
+   "text": "Soalan pertama. Berapakah bilangan Rukun Islam? A, empat. B, lima. C, enam. D, tujuh.",
+   "start": 4.85,
+   "end": 12.132
+  },
+  {
+   "i": 2,
+   "text": "Jawapannya B, lima. Sahih al-Bukhari, hadis nombor lapan.",
+   "start": 17.432,
+   "end": 20.474
+  },
+  {
+   "i": 3,
+   "text": "Soalan kedua. Berapakah bilangan Rukun Iman? A, enam. B, lima. C, tujuh. D, empat.",
+   "start": 20.974,
+   "end": 28.136
+  },
+  {
+   "i": 4,
+   "text": "Jawapannya A, enam. Seperti dalam hadis Jibril, riwayat Sahih Muslim.",
+   "start": 33.436,
+   "end": 37.254
+  },
+  {
+   "i": 5,
+   "text": "Soalan ketiga. Yang manakah bukan Rukun Iman? A, beriman kepada malaikat. B, beriman kepada qada' dan qadar. C, menunaikan haji. D, beriman kepada hari akhirat.",
+   "start": 37.754,
+   "end": 46.683
+  },
+  {
+   "i": 6,
+   "text": "Jawapannya C. Menunaikan haji ialah Rukun Islam, bukan Rukun Iman.",
+   "start": 51.983,
+   "end": 55.306
+  },
+  {
+   "i": 7,
+   "text": "Soalan keempat. Rukun Islam manakah yang Allah wajibkan atas sesiapa yang mampu sampai ke Baitullah? A, solat. B, zakat. C, puasa. D, haji.",
+   "start": 55.806,
+   "end": 65.073
+  },
+  {
+   "i": 8,
+   "text": "Jawapannya D, haji. Surah Ali Imran, ayat sembilan puluh tujuh.",
+   "start": 70.373,
+   "end": 73.701
+  },
+  {
+   "i": 9,
+   "text": "Soalan kelima. Kitab apakah yang Allah berikan kepada Nabi Isa alaihissalam? A, Zabur. B, Injil. C, Taurat. D, Suhuf.",
+   "start": 74.201,
+   "end": 82.186
+  },
+  {
+   "i": 10,
+   "text": "Jawapannya B, Injil. Surah Al-Maidah, ayat empat puluh enam.",
+   "start": 87.486,
+   "end": 90.841
+  },
+  {
+   "i": 11,
+   "text": "Berapa markah anda? Tulis di ruangan komen.",
+   "start": 91.341,
+   "end": 93.879
+  }
+ ]
+}

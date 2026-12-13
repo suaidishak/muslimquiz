@@ -1,0 +1,78 @@
+{
+ "duration": 96.475,
+ "voice": "clips:clips",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Kuiz Muslim! Lima soalan tentang kisah para nabi. Berapa yang anda boleh jawab?",
+   "start": 0.2,
+   "end": 4.316
+  },
+  {
+   "i": 1,
+   "text": "Soalan pertama. Nabi manakah yang ditelan oleh ikan besar? A, Nabi Musa. B, Nabi Nuh. C, Nabi Yunus. D, Nabi Isa.",
+   "start": 4.566,
+   "end": 11.519
+  },
+  {
+   "i": 2,
+   "text": "Jawapannya C, Nabi Yunus alaihissalam. Surah As-Saffat, ayat seratus tiga puluh sembilan hingga seratus empat puluh dua.",
+   "start": 16.819,
+   "end": 22.902
+  },
+  {
+   "i": 3,
+   "text": "Soalan kedua. Nabi manakah yang Allah perintahkan membina bahtera? A, Nabi Nuh. B, Nabi Ibrahim. C, Nabi Daud. D, Nabi Yusuf.",
+   "start": 23.402,
+   "end": 30.251
+  },
+  {
+   "i": 4,
+   "text": "Jawapannya A, Nabi Nuh alaihissalam. Surah Hud, ayat tiga puluh tujuh.",
+   "start": 35.551,
+   "end": 39.12
+  },
+  {
+   "i": 5,
+   "text": "Soalan ketiga. Siapakah yang meninggikan asas Kaabah bersama Nabi Ismail? A, Nabi Ishak. B, Nabi Musa. C, Nabi Yaakub. D, Nabi Ibrahim.",
+   "start": 39.62,
+   "end": 47.659
+  },
+  {
+   "i": 6,
+   "text": "Jawapannya D, Nabi Ibrahim alaihissalam. Surah Al-Baqarah, ayat seratus dua puluh tujuh.",
+   "start": 52.959,
+   "end": 57.486
+  },
+  {
+   "i": 7,
+   "text": "Soalan keempat. Nabi manakah yang tersenyum mendengar kata-kata seekor semut? A, Nabi Daud. B, Nabi Sulaiman. C, Nabi Yunus. D, Nabi Hud.",
+   "start": 57.986,
+   "end": 66.232
+  },
+  {
+   "i": 8,
+   "text": "Jawapannya B, Nabi Sulaiman alaihissalam. Surah An-Naml, ayat lapan belas dan sembilan belas.",
+   "start": 71.532,
+   "end": 76.213
+  },
+  {
+   "i": 9,
+   "text": "Soalan kelima. Kitab Zabur diberikan kepada nabi yang mana? A, Nabi Musa. B, Nabi Isa. C, Nabi Daud. D, Nabi Ibrahim.",
+   "start": 76.713,
+   "end": 83.457
+  },
+  {
+   "i": 10,
+   "text": "Jawapannya C, Nabi Daud alaihissalam. Surah Al-Isra, ayat lima puluh lima.",
+   "start": 88.757,
+   "end": 92.534
+  },
+  {
+   "i": 11,
+   "text": "Berapa markah anda? Tulis di ruangan komen.",
+   "start": 93.034,
+   "end": 95.625
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "duration": 93.326,
+ "voice": "clips:clips",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Kuiz Muslim! Lima soalan tentang Al-Quran. Berapa yang anda boleh jawab?",
+   "start": 0.2,
+   "end": 4.328
+  },
+  {
+   "i": 1,
+   "text": "Soalan pertama. Surah manakah yang digelar Ummul Quran, atau Ibu Al-Quran? A, Al-Ikhlas. B, Al-Fatihah. C, Yasin. D, Al-Baqarah.",
+   "start": 4.578,
+   "end": 13.87
+  },
+  {
+   "i": 2,
+   "text": "Jawapannya B, Surah Al-Fatihah. Sahih al-Bukhari.",
+   "start": 19.17,
+   "end": 22.146
+  },
+  {
+   "i": 3,
+   "text": "Soalan kedua. Surah manakah yang menyamai sepertiga Al-Quran? A, Al-Kafirun. B, An-Nas. C, Al-Ikhlas. D, Al-Falaq.",
+   "start": 22.646,
+   "end": 30.058
+  },
+  {
+   "i": 4,
+   "text": "Jawapannya C, Surah Al-Ikhlas. Riwayat Bukhari dan Muslim.",
+   "start": 35.358,
+   "end": 38.558
+  },
+  {
+   "i": 5,
+   "text": "Soalan ketiga. Apakah ayat yang paling agung dalam Al-Quran? A, Ayat Kursi. B, Ayat Seribu Dinar. C, ayat terakhir Al-Baqarah. D, ayat pertama Al-Fatihah.",
+   "start": 39.058,
+   "end": 48.597
+  },
+  {
+   "i": 6,
+   "text": "Jawapannya A, Ayat Kursi. Sahih Muslim.",
+   "start": 53.897,
+   "end": 56.353
+  },
+  {
+   "i": 7,
+   "text": "Soalan keempat. Wahyu pertama, Iqra', terdapat dalam surah apa? A, Al-Fatihah. B, Al-Muddaththir. C, Al-Muzzammil. D, Al-Alaq.",
+   "start": 56.853,
+   "end": 65.813
+  },
+  {
+   "i": 8,
+   "text": "Jawapannya D, Surah Al-Alaq. Sahih al-Bukhari, hadis nombor tiga.",
+   "start": 71.113,
+   "end": 74.274
+  },
+  {
+   "i": 9,
+   "text": "Soalan kelima. Surah manakah yang dinamakan sempena lebah? A, An-Naml. B, An-Nahl. C, Al-Ankabut. D, Al-Fil.",
+   "start": 74.774,
+   "end": 81.433
+  },
+  {
+   "i": 10,
+   "text": "Jawapannya B, Surah An-Nahl. An-Naml pula bermaksud semut.",
+   "start": 86.733,
+   "end": 89.475
+  },
+  {
+   "i": 11,
+   "text": "Berapa markah anda? Tulis di ruangan komen.",
+   "start": 89.975,
+   "end": 92.476
+  }
+ ]
+}

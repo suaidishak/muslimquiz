@@ -1,0 +1,75 @@
+{
+ "title": "Kuiz Muslim #6: Kisah Para Nabi 2",
+ "voice": "revolab:ahmad-642668a6",
+ "lead": 0.2,
+ "outro": 0.6,
+ "gap": 0.25,
+ "music": "none",
+ "sources": [
+  "Surah An-Naml 27:18-19",
+  "Surah Al-Anbiya 21:69",
+  "Surah Taha 20:20",
+  "Surah Al-A'raf 7:73",
+  "Surah Yusuf 12:15"
+ ],
+ "lines": [
+  {
+   "text": "Kuiz Muslim! Lima soalan tentang kisah para nabi. Berapa yang anda boleh jawab?",
+   "caps": "Kuiz Muslim! | Lima soalan | tentang kisah para nabi. | Berapa yang | anda boleh jawab?"
+  },
+  {
+   "text": "Soalan pertama. Nabi manakah yang mendengar kata-kata seekor semut? A, Nabi Daud. B, Nabi Sulaiman. C, Nabi Musa. D, Nabi Isa.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya B, Nabi Sulaiman alaihissalam. Surah An-Naml.",
+   "caps": "Jawapannya B, | Nabi Sulaiman AS. | Surah An-Naml.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan kedua. Api menjadi sejuk dan selamat untuk nabi manakah? A, Nabi Nuh. B, Nabi Hud. C, Nabi Ibrahim. D, Nabi Lut.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya C, Nabi Ibrahim alaihissalam. Surah Al-Anbiya.",
+   "caps": "Jawapannya C, | Nabi Ibrahim AS. | Surah Al-Anbiya.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan ketiga. Tongkat Nabi Musa alaihissalam bertukar menjadi apa? A, Burung. B, Singa. C, Ikan. D, Ular.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya D, seekor ular. Surah Taha.",
+   "caps": "Jawapannya D, | seekor ular. | Surah Taha.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan keempat. Unta betina menjadi mukjizat untuk nabi manakah? A, Nabi Soleh. B, Nabi Hud. C, Nabi Syu'aib. D, Nabi Yusuf.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya A, Nabi Soleh alaihissalam. Surah Al-A'raf.",
+   "caps": "Jawapannya A, | Nabi Soleh AS. | Surah Al-A'raf.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan kelima. Nabi Yusuf alaihissalam dicampak oleh saudara-saudaranya ke dalam apa? A, Sungai. B, Perigi. C, Gua. D, Laut.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya B, ke dalam perigi. Surah Yusuf.",
+   "caps": "Jawapannya B, | ke dalam perigi. | Surah Yusuf.",
+   "gap": 0.5
+  },
+  {
+   "text": "Berapa markah anda? Tulis di ruangan komen.",
+   "caps": "Berapa markah anda? | Tulis di | ruangan komen."
+  }
+ ]
+}

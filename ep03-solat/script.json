@@ -1,0 +1,19 @@
+{ "title": "Kuiz Muslim #3: Solat", "voice": "revolab:ahmad-642668a6", "lead": 0.2, "outro": 0.6, "gap": 0.25, "music": "none",
+ "sources": ["Sahih al-Bukhari 349 (Abu Zar RA): lima solat, pahalanya lima puluh, difardukan pada malam Isra' Mi'raj",
+  "Surah Al-Baqarah 2:144: palingkanlah mukamu ke arah Masjidil Haram",
+  "Sahih al-Bukhari 645; Sahih Muslim 650 (Ibn Umar RA): solat berjemaah 27 darjat lebih baik",
+  "Sahih al-Bukhari 657; Sahih Muslim 651 (Abu Hurairah RA): solat paling berat bagi munafik ialah Isyak dan Subuh"],
+ "lines": [
+  { "text": "Kuiz Muslim! Lima soalan tentang solat. Berapa yang anda boleh jawab?", "caps": "Kuiz Muslim! | Lima soalan | tentang solat. | Berapa yang | anda boleh jawab?" },
+  { "text": "Soalan pertama. Berapakah solat fardu sehari semalam? A, tiga. B, empat. C, enam. D, lima.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya D, lima waktu. Sahih al-Bukhari, hadis nombor tiga ratus empat puluh sembilan.", "caps": "Jawapannya D, | lima waktu. | Sahih al-Bukhari, | hadis nombor 349.", "gap": 0.5 },
+  { "text": "Soalan kedua. Pada peristiwa apakah solat lima waktu difardukan? A, Hijrah. B, Isra' Mi'raj. C, Perang Badar. D, Pembukaan Makkah.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya B, peristiwa Isra' Mi'raj. Juga dalam Sahih al-Bukhari.", "caps": "Jawapannya B, | peristiwa | Isra' Mi'raj. | Juga dalam | Sahih al-Bukhari.", "gap": 0.5 },
+  { "text": "Soalan ketiga. Ke arah manakah umat Islam menghadap ketika solat? A, Masjidil Haram. B, Masjid Nabawi. C, Masjidil Aqsa. D, Masjid Quba.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya A, Masjidil Haram, tempat letaknya Kaabah. Surah Al-Baqarah, ayat seratus empat puluh empat.", "caps": "Jawapannya A, | Masjidil Haram, | tempat letaknya | Kaabah. | Surah Al-Baqarah, | ayat 144.", "gap": 0.5 },
+  { "text": "Soalan keempat. Solat berjemaah lebih baik daripada solat bersendirian sebanyak berapa darjat? A, tujuh. B, sepuluh. C, dua puluh tujuh. D, tujuh puluh.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya C, dua puluh tujuh darjat. Riwayat Bukhari dan Muslim.", "caps": "Jawapannya C, | dua puluh | tujuh darjat. | Riwayat Bukhari | dan Muslim.", "gap": 0.5 },
+  { "text": "Soalan kelima. Dua solat manakah yang paling berat bagi orang munafik? A, Zohor dan Asar. B, Maghrib dan Isyak. C, Asar dan Maghrib. D, Isyak dan Subuh.", "nocap": true, "gap": 5.3 },
+  { "text": "Jawapannya D, Isyak dan Subuh. Riwayat Bukhari dan Muslim.", "caps": "Jawapannya D, | Isyak | dan Subuh. | Riwayat Bukhari | dan Muslim.", "gap": 0.5 },
+  { "text": "Berapa markah anda? Tulis di ruangan komen.", "caps": "Berapa markah anda? | Tulis di | ruangan komen." }
+ ] }

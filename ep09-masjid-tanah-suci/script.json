@@ -1,0 +1,75 @@
+{
+ "title": "Kuiz Muslim #9: Masjid dan Tanah Suci",
+ "voice": "revolab:ahmad-642668a6",
+ "lead": 0.2,
+ "outro": 0.6,
+ "gap": 0.25,
+ "music": "none",
+ "sources": [
+  "Surah Ali Imran 3:96",
+  "Sahih al-Bukhari 1189 · Sahih Muslim 1397",
+  "Sahih al-Bukhari 1190 · Sahih Muslim 1394",
+  "Surah Al-Isra' 17:1",
+  "Sahih al-Bukhari 40"
+ ],
+ "lines": [
+  {
+   "text": "Kuiz Muslim! Lima soalan tentang masjid dan tanah suci. Berapa yang anda boleh jawab?",
+   "caps": "Kuiz Muslim! | Lima soalan | tentang masjid dan tanah suci. | Berapa yang | anda boleh jawab?"
+  },
+  {
+   "text": "Soalan pertama. Rumah ibadat pertama yang dibina untuk manusia terletak di mana? A, Madinah. B, Baitulmaqdis. C, Makkah. D, Taif.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya C, di Makkah. Surah Ali Imran.",
+   "caps": "Jawapannya C, | di Makkah. | Surah Ali Imran.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan kedua. Masjid manakah tidak termasuk tiga masjid yang digalakkan untuk bermusafir ke sana? A, Masjidil Haram. B, Masjid Nabawi. C, Masjid Quba. D, Masjidil Aqsa.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya C, Masjid Quba. Riwayat Bukhari dan Muslim.",
+   "caps": "Jawapannya C, | Masjid Quba. | Riwayat Bukhari | dan Muslim.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan ketiga. Solat di Masjid Nabawi lebih baik daripada berapa solat di masjid lain? A, seratus. B, seribu. C, lima ratus. D, dua puluh tujuh.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya B, seribu solat, kecuali Masjidil Haram. Riwayat Bukhari dan Muslim.",
+   "caps": "Jawapannya B, | seribu solat, | kecuali Masjidil Haram. | Riwayat Bukhari | dan Muslim.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan keempat. Peristiwa Israk adalah dari Masjidil Haram ke masjid apa? A, Masjid Quba. B, Masjid Nabawi. C, Masjid Qiblatain. D, Masjidil Aqsa.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya D, Masjidil Aqsa. Surah Al-Isra'.",
+   "caps": "Jawapannya D, | Masjidil Aqsa. | Surah Al-Isra'.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan kelima. Di manakah kiblat pertama umat Islam? A, Baitulmaqdis. B, Makkah. C, Madinah. D, Taif.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya A, Baitulmaqdis. Sahih al-Bukhari.",
+   "caps": "Jawapannya A, | Baitulmaqdis. | Sahih al-Bukhari.",
+   "gap": 0.5
+  },
+  {
+   "text": "Berapa markah anda? Tulis di ruangan komen.",
+   "caps": "Berapa markah anda? | Tulis di | ruangan komen."
+  }
+ ]
+}
