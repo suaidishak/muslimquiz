@@ -1,0 +1,75 @@
+{
+ "title": "Kuiz Muslim #11: Tumbuhan dalam Al-Quran",
+ "voice": "revolab:ahmad-642668a6",
+ "lead": 0.2,
+ "outro": 0.6,
+ "gap": 0.25,
+ "music": "none",
+ "sources": [
+  "Surah At-Tin 95:1",
+  "Surah Maryam 19:25",
+  "Surah An-Nur 24:35",
+  "Surah Yusuf 12:43",
+  "Surah An-Nahl 16:11"
+ ],
+ "lines": [
+  {
+   "text": "Kuiz Muslim! Lima soalan tentang tumbuhan dalam Al-Quran. Berapa yang anda boleh jawab?",
+   "caps": "Kuiz Muslim! | Lima soalan | tentang tumbuhan dalam Al-Quran. | Berapa yang | anda boleh jawab?"
+  },
+  {
+   "text": "Soalan pertama. Buah apakah yang disebut bersama zaitun dalam ayat pertama Surah At-Tin? A, Delima. B, Tin. C, Anggur. D, Kurma.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya B, buah tin. Surah At-Tin, ayat pertama.",
+   "caps": "Jawapannya B, | buah tin. | Surah At-Tin, | ayat pertama.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan kedua. Maryam disuruh menggoncangkan batang pokok apa supaya buahnya gugur? A, Zaitun. B, Delima. C, Kurma. D, Anggur.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya C, pokok kurma. Surah Maryam, ayat dua puluh lima.",
+   "caps": "Jawapannya C, | pokok kurma. | Surah Maryam, | ayat dua puluh lima.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan ketiga. Dalam perumpamaan lampu di Surah An-Nur, minyak daripada pokok apa yang disebut? A, Zaitun. B, Kelapa. C, Sawit. D, Bijan.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya A, pokok zaitun. Surah An-Nur, ayat tiga puluh lima.",
+   "caps": "Jawapannya A, | pokok zaitun. | Surah An-Nur, | ayat tiga puluh lima.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan keempat. Dalam mimpi raja Mesir di Surah Yusuf, berapa tangkai biji-bijian hijau yang dilihat? A, Lima. B, Enam. C, Lapan. D, Tujuh.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya D, tujuh tangkai. Surah Yusuf, ayat empat puluh tiga.",
+   "caps": "Jawapannya D, | tujuh tangkai. | Surah Yusuf, | ayat empat puluh tiga.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan kelima. Buah manakah disebut namanya bersama zaitun dan kurma dalam Surah An-Nahl, ayat sebelas? A, Mangga. B, Anggur. C, Nanas. D, Manggis.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya B, buah anggur. Surah An-Nahl, ayat sebelas.",
+   "caps": "Jawapannya B, | buah anggur. | Surah An-Nahl, | ayat sebelas.",
+   "gap": 0.5
+  },
+  {
+   "text": "Berapa markah anda? Tulis di ruangan komen.",
+   "caps": "Berapa markah anda? | Tulis di | ruangan komen."
+  }
+ ]
+}

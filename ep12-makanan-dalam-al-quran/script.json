@@ -1,0 +1,75 @@
+{
+ "title": "Kuiz Muslim #12: Makanan dalam Al-Quran",
+ "voice": "revolab:ahmad-642668a6",
+ "lead": 0.2,
+ "outro": 0.6,
+ "gap": 0.25,
+ "music": "none",
+ "sources": [
+  "Surah An-Nahl 16:66",
+  "Surah An-Nahl 16:67",
+  "Surah An-Nahl 16:69",
+  "Surah Al-Baqarah 2:57",
+  "Surah Al-Ma'idah 5:96"
+ ],
+ "lines": [
+  {
+   "text": "Kuiz Muslim! Lima soalan tentang makanan dalam Al-Quran. Berapa yang anda boleh jawab?",
+   "caps": "Kuiz Muslim! | Lima soalan | tentang makanan dalam Al-Quran. | Berapa yang | anda boleh jawab?"
+  },
+  {
+   "text": "Soalan pertama. Apakah minuman bersih yang disebut keluar daripada binatang ternak? A, Susu. B, Madu. C, Air. D, Jus.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya A, susu. Surah An-Nahl, ayat enam puluh enam.",
+   "caps": "Jawapannya A, | susu. | Surah An-Nahl, | ayat enam puluh enam.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan kedua. Buah apakah yang disebut bersama kurma dalam Surah An-Nahl, ayat enam puluh tujuh? A, Zaitun. B, Anggur. C, Tin. D, Delima.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya B, anggur. Surah An-Nahl, ayat enam puluh tujuh.",
+   "caps": "Jawapannya B, | anggur. | Surah An-Nahl, | ayat enam puluh tujuh.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan ketiga. Minuman yang keluar daripada lebah disebut sebagai apa? A, Susu. B, Air. C, Madu. D, Minyak.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya C, madu. Surah An-Nahl, ayat enam puluh sembilan.",
+   "caps": "Jawapannya C, | madu. | Surah An-Nahl, | ayat enam puluh sembilan.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan keempat. Apakah dua makanan yang disebut diturunkan kepada Bani Israel? A, Roti dan susu. B, Kurma dan anggur. C, Ikan dan madu. D, Mann dan Salwa.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya D, Mann dan Salwa. Surah Al-Baqarah, ayat lima puluh tujuh.",
+   "caps": "Jawapannya D, | Mann dan Salwa. | Surah Al-Baqarah, | ayat lima puluh tujuh.",
+   "gap": 0.5
+  },
+  {
+   "text": "Soalan kelima. Makanan yang didapati dari manakah disebut dihalalkan dalam Surah Al-Ma’idah? A, Laut. B, Gunung. C, Padang pasir. D, Sungai.",
+   "nocap": true,
+   "gap": 5.3
+  },
+  {
+   "text": "Jawapannya A, laut. Surah Al-Ma’idah, ayat sembilan puluh enam.",
+   "caps": "Jawapannya A, | laut. | Surah Al-Ma’idah, | ayat sembilan puluh enam.",
+   "gap": 0.5
+  },
+  {
+   "text": "Berapa markah anda? Tulis di ruangan komen.",
+   "caps": "Berapa markah anda? | Tulis di | ruangan komen."
+  }
+ ]
+}

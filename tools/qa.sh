@@ -1,6 +1,9 @@
 #!/bin/bash
 # usage: tools/qa.sh <ep dir> [offset=1.8] -> review/qa_sheet.jpg (one question frame + mid of each answer)
-cd "$1"; OFF=${2:-1.8}; mkdir -p review/qa; rm -f review/qa/*.jpg
+set -euo pipefail
+cd "${1:?Usage: bash tools/qa.sh <episode folder> [offset]}"
+test -f data/lines.json || { echo "Missing data/lines.json: generate narration first." >&2; exit 1; }
+OFF=${2:-1.8}; mkdir -p review/qa; rm -f review/qa/*.jpg
 TS=$(python3 -c "
 import json;L=json.load(open('data/lines.json'))['lines']
 print(' '.join(['%.2f'%(L[1]['end']-0.5)]+['%.2f'%(L[i]['start']+$OFF) for i in (2,4,6,8,10)]))")

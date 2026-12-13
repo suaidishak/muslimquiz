@@ -131,3 +131,27 @@ Folder: `ep10-kalendar-islam/`
 | 3 | Puasa hari Asyura menghapuskan dosa untuk tempoh berapa lama? | Sebulan | Seminggu | Dua tahun | Setahun yang lalu | **D** | Sahih Muslim 1162 |
 | 4 | Kiraan tahun Hijrah bermula daripada peristiwa apa? | Hijrah ke Madinah | Kelahiran Nabi ﷺ | Turunnya wahyu | Pembukaan Makkah | **A** | Sahih al-Bukhari 3934 |
 | 5 | Kalendar Islam berpandukan peredaran apa? | Matahari | Bulan | Bintang | Musim | **B** | Surah Al-Baqarah 2:189 |
+
+## Kuiz Muslim #11: Tumbuhan dalam Al-Quran
+
+Folder: `ep11-tumbuhan-dalam-al-quran/`
+
+| # | Soalan | A | B | C | D | Jawapan | Sumber (disemak) |
+|---|---|---|---|---|---|---|---|
+| 1 | Buah apakah yang disebut bersama zaitun dalam ayat pertama Surah At-Tin? | Delima | Tin | Anggur | Kurma | **B** | Surah At-Tin 95:1 |
+| 2 | Maryam disuruh menggoncangkan batang pokok apa supaya buahnya gugur? | Zaitun | Delima | Kurma | Anggur | **C** | Surah Maryam 19:25 |
+| 3 | Dalam perumpamaan lampu di Surah An-Nur, minyak daripada pokok apa yang disebut? | Zaitun | Kelapa | Sawit | Bijan | **A** | Surah An-Nur 24:35 |
+| 4 | Dalam mimpi raja Mesir di Surah Yusuf, berapa tangkai biji-bijian hijau yang dilihat? | Lima | Enam | Lapan | Tujuh | **D** | Surah Yusuf 12:43 |
+| 5 | Buah manakah disebut namanya bersama zaitun dan kurma dalam Surah An-Nahl, ayat sebelas? | Mangga | Anggur | Nanas | Manggis | **B** | Surah An-Nahl 16:11 |
+
+## Kuiz Muslim #12: Makanan dalam Al-Quran
+
+Folder: `ep12-makanan-dalam-al-quran/`
+
+| # | Soalan | A | B | C | D | Jawapan | Sumber (disemak) |
+|---|---|---|---|---|---|---|---|
+| 1 | Apakah minuman bersih yang disebut keluar daripada binatang ternak? | Susu | Madu | Air | Jus | **A** | Surah An-Nahl 16:66 |
+| 2 | Buah apakah yang disebut bersama kurma dalam Surah An-Nahl, ayat enam puluh tujuh? | Zaitun | Anggur | Tin | Delima | **B** | Surah An-Nahl 16:67 |
+| 3 | Minuman yang keluar daripada lebah disebut sebagai apa? | Susu | Air | Madu | Minyak | **C** | Surah An-Nahl 16:69 |
+| 4 | Apakah dua makanan yang disebut diturunkan kepada Bani Israel? | Roti dan susu | Kurma dan anggur | Ikan dan madu | Mann dan Salwa | **D** | Surah Al-Baqarah 2:57 |
+| 5 | Makanan yang didapati dari manakah disebut dihalalkan dalam Surah Al-Ma'idah? | Laut | Gunung | Padang pasir | Sungai | **A** | Surah Al-Ma'idah 5:96 |

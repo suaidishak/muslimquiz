@@ -1,0 +1,78 @@
+{
+ "duration": 94.196,
+ "voice": "clips:clips",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Kuiz Muslim! Lima soalan tentang makanan dalam Al-Quran. Berapa yang anda boleh jawab?",
+   "start": 0.2,
+   "end": 4.703
+  },
+  {
+   "i": 1,
+   "text": "Soalan pertama. Apakah minuman bersih yang disebut keluar daripada binatang ternak? A, Susu. B, Madu. C, Air. D, Jus.",
+   "start": 4.953,
+   "end": 11.523
+  },
+  {
+   "i": 2,
+   "text": "Jawapannya A, susu. Surah An-Nahl, ayat enam puluh enam.",
+   "start": 16.823,
+   "end": 19.758
+  },
+  {
+   "i": 3,
+   "text": "Soalan kedua. Buah apakah yang disebut bersama kurma dalam Surah An-Nahl, ayat enam puluh tujuh? A, Zaitun. B, Anggur. C, Tin. D, Delima.",
+   "start": 20.258,
+   "end": 29.213
+  },
+  {
+   "i": 4,
+   "text": "Jawapannya B, anggur. Surah An-Nahl, ayat enam puluh tujuh.",
+   "start": 34.513,
+   "end": 37.492
+  },
+  {
+   "i": 5,
+   "text": "Soalan ketiga. Minuman yang keluar daripada lebah disebut sebagai apa? A, Susu. B, Air. C, Madu. D, Minyak.",
+   "start": 37.992,
+   "end": 44.226
+  },
+  {
+   "i": 6,
+   "text": "Jawapannya C, madu. Surah An-Nahl, ayat enam puluh sembilan.",
+   "start": 49.526,
+   "end": 52.861
+  },
+  {
+   "i": 7,
+   "text": "Soalan keempat. Apakah dua makanan yang disebut diturunkan kepada Bani Israel? A, Roti dan susu. B, Kurma dan anggur. C, Ikan dan madu. D, Mann dan Salwa.",
+   "start": 53.361,
+   "end": 63.432
+  },
+  {
+   "i": 8,
+   "text": "Jawapannya D, Mann dan Salwa. Surah Al-Baqarah, ayat lima puluh tujuh.",
+   "start": 68.732,
+   "end": 72.148
+  },
+  {
+   "i": 9,
+   "text": "Soalan kelima. Makanan yang didapati dari manakah disebut dihalalkan dalam Surah Al-Ma\u2019idah? A, Laut. B, Gunung. C, Padang pasir. D, Sungai.",
+   "start": 72.648,
+   "end": 81.621
+  },
+  {
+   "i": 10,
+   "text": "Jawapannya A, laut. Surah Al-Ma\u2019idah, ayat sembilan puluh enam.",
+   "start": 86.921,
+   "end": 90.334
+  },
+  {
+   "i": 11,
+   "text": "Berapa markah anda? Tulis di ruangan komen.",
+   "start": 90.834,
+   "end": 93.346
+  }
+ ]
+}

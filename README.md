@@ -22,6 +22,8 @@ Everything is made in code: Three.js scenes rendered frame by frame in headless 
 | 8 | Akhlak dalam Hadis | `ep08-akhlak-dalam-hadis/` |
 | 9 | Masjid & Tanah Suci | `ep09-masjid-tanah-suci/` |
 | 10 | Kalendar Islam | `ep10-kalendar-islam/` |
+| 11 | Tumbuhan dalam Al-Quran | `ep11-tumbuhan-dalam-al-quran/` |
+| 12 | Makanan dalam Al-Quran | `ep12-makanan-dalam-al-quran/` |
 
 ## Start here
 
@@ -59,13 +61,43 @@ cd .. && tools/render.sh ep10-kalendar-islam "Kuiz Muslim 10 - Kalendar Islam"
 
 The result is `ep10-kalendar-islam/renders/Kuiz Muslim 10 - Kalendar Islam.mp4` (1080×1920, 30 fps, about -14 LUFS).
 
+## Making a new episode
+
+Episode content must be reviewed before using paid narration. Add the new episode's question data to `tools/eps.py`, then generate its draft:
+
+```bash
+python3 tools/gen_ep.py 13
+less ep13-your-slug/DRAFT.md
+```
+
+The folder name is the slug generated from `tools/eps.py`; replace `ep13-your-slug` in every later command with that actual folder name. Do not use the literal placeholder.
+
+After the questions and sources are approved, generate narration with the Revolab key in your shell or in `.revolab_key`:
+
+```bash
+bash tools/voice.sh ep13-your-slug
+```
+
+Then write the episode's answer scenes in `parts/`, patch them into the copied engine, and validate the result:
+
+```bash
+python3 tools/make_ep.py ep13-your-slug ep13-your-slug/parts
+(cd ep13-your-slug && node tools/capture.mjs check)
+bash tools/qa.sh ep13-your-slug
+open ep13-your-slug/review/qa_sheet.jpg
+bash tools/render.sh ep13-your-slug "Kuiz Muslim 13 - Your Title"
+open "ep13-your-slug/renders/Kuiz Muslim 13 - Your Title.mp4"
+```
+
+Rendering needs temporary disk space for Chrome, frame encoding, and the final MP4. Keep at least 1 GB free before starting. A failed render must not be treated as a playable video; check the command output and open the file only after it completes successfully.
+
 ## Layout
 
 ```
 README.md  AGENTS.md  SKILLS.md  CAPTIONS.md
 docs/                 series bible, content rules, engine notes, episode index
 tools/                series-level scripts (shared by every episode)
-  eps.py              question data for episodes 6-10 (the model for new ones)
+  eps.py              question data for episodes 6-12 (the model for new ones)
   gen_ep.py N         makes epNN folder + script.json + DRAFT.md + COVER_PROMPT.md + parts/q.js
   voice.sh <ep>       script.txt → Revolab TTS → ×1.2 → clips/ → data/lines.json + words.json
   make_ep.py <ep> <parts>   swaps parts/*.js into <ep>/src/shots.js between //@X-BEGIN/END markers

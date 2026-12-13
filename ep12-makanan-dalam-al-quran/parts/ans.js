@@ -1,0 +1,5 @@
+  ans(0, { note: 'clear glass of milk on a stone plinth; slow forward dolly', draw(lt, d, t) { popLab(ML.lab, clamp((lt - 0.35) / 0.4)); shoot(ML.scene, [], V3(0.2, 2.6, 8.4), V3(0, 2.5, 7.4), V3(0, 1.5, 0), null, eio(clamp(lt / d)), 44); } });
+  ans(1, { note: 'grapes and dates in a bowl; static food display', draw(lt, d, t) { popLab(FG.lab, clamp((lt - 0.35) / 0.4)); shoot(FG.scene, [], V3(0, 2.7, 9.5), V3(0, 2.7, 9.5), V3(0, 1.7, 0), null, 0, 44); } });
+  ans(2, { note: 'honey jar with dipper; slow forward dolly', draw(lt, d, t) { popLab(HY.lab, clamp((lt - 0.35) / 0.4)); shoot(HY.scene, [], V3(0.3, 2.8, 9), V3(0.1, 2.7, 8), V3(0, 1.7, 0), null, eio(clamp(lt / d)), 44); } });
+  ans(3, { note: 'two bowls with distinct food shapes for Mann and Salwa; static', draw(lt, d, t) { popLab(MS.lab, clamp((lt - 0.35) / 0.4)); shoot(MS.scene, [], V3(0, 2.8, 9.5), V3(0, 2.8, 9.5), V3(0, 1.6, 0), null, 0, 44); } });
+  ans(4, { note: 'fish in a calm sea-coloured set; gentle forward dolly', draw(lt, d, t) { popLab(SE.lab, clamp((lt - 0.35) / 0.4)); shoot(SE.scene, [], V3(-0.2, 2.6, 9), V3(0, 2.5, 8), V3(0, 1.6, 0), null, eio(clamp(lt / d)), 44); } });

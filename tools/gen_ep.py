@@ -14,7 +14,7 @@ for k, q in enumerate(E['qs']):
 lines.append(dict(text='Berapa markah anda? Tulis di ruangan komen.', caps='Berapa markah anda? | Tulis di | ruangan komen.'))
 json.dump(dict(title=f"Kuiz Muslim #{N}: {E['title']}", voice='revolab:ahmad-642668a6', lead=0.2, outro=0.6, gap=0.25, music='none', sources=[q['src'] for q in E['qs']], lines=lines), open(os.path.join(ep, 'script.json'), 'w'), ensure_ascii=False, indent=1)
 # draft
-d = [f"# Kuiz Muslim #{N}: {E['title']} (diluluskan awal oleh pengguna, 2026-12-13)\n", "Format sama: 5 soalan, kiraan 5 s senyap, jawapan + kad sumber. Suara Revolab Ahmad ×1.2. Tiada narasi Arab.\n",
+d = [f"# Kuiz Muslim #{N}: {E['title']} (draf — menunggu kelulusan pengguna)\n", "Format sama: 5 soalan, kiraan 5 s senyap, jawapan + kad sumber. Suara Revolab Ahmad ×1.2. Tiada narasi Arab.\n",
      "| # | Soalan | A | B | C | D | Jawapan | Sumber (disemak) |", "|---|---|---|---|---|---|---|---|"]
 for k, q in enumerate(E['qs']):
     d.append(f"| {k+1} | {q['q']} | " + ' | '.join(q['o']) + f" | **{LET[q['a']]}** | {q['src']} |")

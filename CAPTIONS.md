@@ -3,8 +3,6 @@
 One file for the whole series. Each new episode is added at the bottom.
 Platforms: TikTok, Instagram Reels, YouTube Shorts, Instagram, Threads.
 
----
-
 ## Kuiz Muslim #1: Rukun Islam & Rukun Iman
 
 **Files:** `ep01-rukun-islam-iman/renders/`
@@ -311,6 +309,37 @@ Tulis markah anda di komen: ?/5 👇
 Kuiz Muslim #11 akan datang, in syaa Allah.
 
 #KuizMuslim #KuizIslam #KalendarIslam #Hijrah #Muharram #IlmuIslam #MuslimMalaysia #BelajarAgama
+```
+
+---
+
+## Kuiz Muslim #12: Makanan dalam Al-Quran
+
+**Files:** `ep12-makanan-dalam-al-quran/renders/`
+- Video: `Kuiz Muslim 12 - Makanan dalam Al-Quran.mp4`
+- Cover image: belum dijana
+
+**Tajuk video:** Kuiz Muslim #12: Makanan dalam Al-Quran 🍯 Berapa markah anda?
+
+**Caption:**
+
+```
+🧠 Kuiz Muslim #12: Makanan dalam Al-Quran
+
+Susu, anggur, madu, Mann dan Salwa, serta makanan laut — berapa yang anda tahu? 🍯 5 soalan, 5 saat setiap satu. Jawab dulu sebelum jawapan keluar! ⏳
+
+Tulis markah anda di komen: ?/5 👇
+
+📚 Sumber jawapan:
+1️⃣ Surah An-Nahl 16:66
+2️⃣ Surah An-Nahl 16:67
+3️⃣ Surah An-Nahl 16:69
+4️⃣ Surah Al-Baqarah 2:57
+5️⃣ Surah Al-Ma'idah 5:96
+
+Kuiz Muslim #13 akan datang, in syaa Allah.
+
+#KuizMuslim #KuizIslam #MakananDalamQuran #AlQuran #IlmuIslam #MuslimMalaysia #BelajarAgama
 ```
 
 ---
